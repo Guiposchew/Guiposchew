@@ -1,16 +1,14 @@
-## Hi there 👋
+Student at the International Physics Studies program at the University of Leipzig (Germany)
 
-<!--
-**Guiposchew/Guiposchew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Here you can find mainly personal and university projects, some from the start of my bachelor. 
 
-Here are some ideas to get you started:
+Interested mainly in Theoretical physics and computer simulation of physical systems, I'm currently in my 6th semester.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently taking the courses:
+- Relativistic Quantum Field Theory
+- Solid State Physics
+- Introduction to General Relativity
+- Introduction to Computer Simulation II
+- Advanced Seminar in Theoretical Physics
+
+For the Advanced Seminar in Theoretical Physics me and my colleagues have been working on the https://github.com/edhar98/majorana-modes-machine, In my repository you can find my branch which may be different from the main rep.
